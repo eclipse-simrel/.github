@@ -9,7 +9,10 @@
       "project_name": "Eclipse Acceleo",
       "new_and_noteworthy_url": "https://github.com/eclipse-acceleo/acceleo/releases/latest"
     },
-    "modeling.atl": {"project_name": "Eclipse ATL"},
+    "modeling.atl": {
+      "project_name": "Eclipse ATL",
+      "new_and_noteworthy_url": "https://github.com/eclipse-atl/atl/releases/latest"
+    },
     "tools.buildship": {"project_name": "Eclipse Buildship: Eclipse Plug-ins for Gradle"},
     "modeling.cdo": {
       "project_name": "Eclipse CDO Model Repository",
@@ -26,7 +29,10 @@
     "webtools.dali": {"project_name": "Eclipse Dali Java Persistence Tools"},
     "tools.datatools": {"project_name": "Eclipse Data Tools Platform"},
     "technology.dltk": {"project_name": "Eclipse Dynamic Languages Toolkit"},
-    "technology.eclemma": {"project_name": "Eclipse EclEmma"},
+    "technology.eclemma": {
+      "project_name": "Eclipse EclEmma",
+      "new_and_noteworthy_url": "https://github.com/eclipse-eclemma/eclemma/releases/latest"
+    },
     "modeling.ecoretools": {
       "project_name": "Eclipse Ecore Tools",
       "new_and_noteworthy_url": "https://github.com/eclipse-ecoretools/ecoretools/releases/latest"
@@ -47,7 +53,7 @@
     "modeling.eef": {"project_name": "Eclipse Extended Editing Framework (EEF)"},
     "modeling.gmf-runtime": {
       "project_name": "Eclipse GMF Runtime",
-      "new_and_noteworthy_url": "https://github.com/eclipse-gmf-runtime/gmf-runtime/releases/latest"
+      "new_and_noteworthy_url": "https://github.com/eclipse-gmf-runtime/gmf-notation/releases/latest"
     },
     "tools.gef": {
       "project_name": "Eclipse Graphical Editing Framework (GEF)",
