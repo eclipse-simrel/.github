@@ -53,23 +53,21 @@ Repository</a>
 </tr>
 
 <tr class="odd">
-<td><p>2026-12 (Future release)</p></td>
+<td><p>2026-12 (Current release)</p></td>
 <td><p>4.42</p></td>
 <td><p>December 09, 2026</p></td>
 <td><p><a
 href="SimRel/2026-12.md">Wiki</a><br />
-<!-- Uncomment on release day
 <a
 href="https://www.eclipse.org/downloads/packages/release/2026-12/r">Package
 Download Page</a><br />
 <a href="https://download.eclipse.org/releases/2026-12/">p2
 Repository</a>
--->
 </p></td>
 </tr>
 
 <tr class="odd">
-<td><p>2026-09 (Current release)</p></td>
+<td><p>2026-09 (Last release)</p></td>
 <td><p>4.41</p></td>
 <td><p>September 09, 2026</p></td>
 <td><p><a
@@ -83,7 +81,7 @@ Repository</a>
 </tr>
 
 <tr class="odd">
-<td><p>2026-06 (Last release)</p></td>
+<td><p>2026-06</p></td>
 <td><p>4.40</p></td>
 <td><p>June 10, 2026</p></td>
 <td><p><a
