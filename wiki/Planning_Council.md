@@ -63,6 +63,7 @@ Telephone Dial in (for higher quality, dial a number based on your curr
 
 ### Meeting Minutes
 
+ - [2027-01-06](Planning_Council/2027-01-06.md)
  - [2026-12-02](Planning_Council/2026-12-02.md)
  - [2026-11-04](Planning_Council/2026-11-04.md)
  - [2026-10-07](Planning_Council/2026-10-07.md)
