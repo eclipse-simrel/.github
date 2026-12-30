@@ -292,6 +292,18 @@ which requires Java-25 or later:
 java scripts/generateReleaseDetails.java <SimRel-Name>
 ```
 
+To generate the entries for the [SimRel calendar](https://calendar.google.com/calendar/embed?src=gchs7nm4nvpm837469ddj9tjlk@group.calendar.google.com),
+run the following command:
+```
+java scripts/generateCalendarEntries.java <SimRel-Name> --preview
+```
+It prints the calculated entries and generates the calendar file `scripts/generated/<SimRel-Name>.ics`.
+With the optional `--preview`, it also opens a preview of the entries in the browser.
+After checking the entries, import the calendar file in the [Google Calendar settings](https://calendar.google.com/calendar/r/settings/export) on a computer.
+Make sure to select the SimRel calendar there, as your personal calendar is preselected.
+Do not import a release whose entries were added manually, as this may duplicate them.
+If a date changes after the import, correct the affected entries in the calendar manually, as importing the file again may not update them.
+
 ### Why This format?
 
 You may be wondering why this format for the wiki pages?
